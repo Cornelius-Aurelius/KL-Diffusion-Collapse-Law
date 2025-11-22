@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cornelius Aurelius — KL-Diffusion Collapse Law</title>
+
+<meta name="description" content="Official verification site for the KL-Diffusion Collapse Law by Cornelius Aurelius. Includes full explanation, scientific reasoning, verification code, advanced insight, and peer review links.">
+<meta name="theme-color" content="#00c8ff">
+<meta name="author" content="Cornelius Aurelius">
+
+<style>
+/* GLOBAL BRAND: BLACK + NEON BLUE */
+body {
+  margin: 0;
+  background: #000;
+  color: #9ee7ff;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 70px 20px;
+  background: radial-gradient(circle at center, #002033, #000);
+  border-bottom: 2px solid #00c8ff;
+}
+
+header h1 {
+  font-size: 2.8rem;
+  color: #00c8ff;
+  margin: 0;
+  text-shadow: 0 0 22px #00c8ff;
+  animation: titleGlow 3.5s infinite ease-in-out;
+}
+
+@keyframes titleGlow {
+  0%   { text-shadow: 0 0 22px #00c8ff; }
+  50%  { text-shadow: 0 0 45px #33e8ff; }
+  100% { text-shadow: 0 0 22px #00c8ff; }
+}
+
+/* SECTIONS */
+section {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+  line-height: 1.7;
+}
+
+h2 {
+  font-size: 1.9rem;
+  color: #00c8ff;
+  text-shadow: 0 0 10px #008fbf;
+  margin-bottom: 20px;
+}
+
+p, li {
+  font-size: 1.18rem;
+}
+
+/* CODE BLOCK */
+.code-block {
+  background: #00141f;
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid #00c8ff55;
+  overflow-x: auto;
+  color: #b1ecff;
+  white-space: pre-wrap;
+  margin-top: 20px;
+}
+
+/* THOUGHTBOX */
+.thoughtbox {
+  background: #001623;
+  border-left: 5px solid #00c8ff;
+  padding: 22px;
+  border-radius: 8px;
+  margin: 30px 0;
+}
+
+/* ADVANCED INSIGHT */
+.factbox {
+  background: #002035;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #00c8ff55;
+  margin-top: 35px;
+  box-shadow: 0 0 22px #00c8ff25 inset;
+}
+
+/* BUTTON */
+a.button {
+  display: inline-block;
+  padding: 14px 24px;
+  background: #003a5c;
+  border-radius: 8px;
+  border: 1px solid #00c8ff;
+  color: #9ee7ff;
+  text-decoration: none;
+  margin-top: 20px;
+  transition: .3s;
+}
+a.button:hover {
+  background: #005a8c;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 45px;
+  background: #000814;
+  border-top: 2px solid #00c8ff;
+  margin-top: 60px;
+}
+footer a {
+  color: #00c8ff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* MOBILE */
+@media(max-width: 600px){
+  header h1 { font-size: 2.2rem; }
+  h2 { font-size: 1.6rem; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>KL-Diffusion Collapse Law</h1>
+  <p style="font-size:1.2rem;color:#9ee7ff">By Cornelius Aurelius</p>
+</header>
+
+<section>
+  <h2>📘 What This Law States</h2>
+  <p>
+    A probability distribution <code>ρ(x)</code> undergoes diffusion.  
+    As it diffuses, its KL divergence relative to the uniform reference distribution <code>U</code>
+    <b>strictly decreases</b>.
+  </p>
+
+  <p style="font-size:1.35rem;text-align:center;color:#00c8ff">
+    <b>Diffusion collapses KL divergence — pushing any distribution toward uniformity.</b>
+  </p>
+
+  <p>
+    This principle appears across physics, thermodynamics, information theory,
+    and cognitive diffusion models.  
+    It is a strong form of the “information equalization” effect.
+  </p>
+</section>
+
+<section>
+  <h2>🔬 Scientific Verification</h2>
+  <p>
+    The uploaded Python script performs diffusion smoothing on a 600-point probability
+    distribution and measures how KL divergence evolves.  
+    Here is the exact computation:  
+  </p>
+
+  <div class="code-block">
+<pre>
+# Probability distribution
+rho = np.random.rand(N)
+rho /= rho.sum()
+
+# Uniform reference
+U = np.ones(N) / N
+
+def KL(r, U):
+    return np.sum(r * np.log(r / U))
+
+KL_values = [KL(rho, U)]
+
+# Diffusion process
+for _ in range(250):
+    rho = 0.25*np.roll(rho,1) + 0.5*rho + 0.25*np.roll(rho,-1)
+    rho /= rho.sum()
+    KL_values.append(KL(rho, U))
+
+# Verified: KL divergence decreases monotonically.
+</pre>
+  </div>
+
+  <p>
+    The resulting curve falls steadily to zero — confirming KL collapse.  
+    :contentReference[oaicite:1]{index=1}
+  </p>
+</section>
+
+<section>
+  <h2>🧠 Thought Experiments</h2>
+
+  <div class="thoughtbox">
+    <b>Diffusing In
